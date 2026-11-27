@@ -1,0 +1,15 @@
+{
+  "name": "synthobs-pilot-rhyme-expedition",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pilot Rhyme Expedition Soft Story suite",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FractiAI/synthobs-pilot-rhyme-expedition.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "research": "node scripts/run_empirical_pipeline.mjs"
+  }
+}
